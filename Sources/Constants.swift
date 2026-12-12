@@ -9,8 +9,8 @@
 import Foundation
 
 public enum AnisetteConstants {
-    public static let defaultClientInfo     = "<MacBookPro18,3> <macOS;26.6;25F84> <com.apple.AuthKit/1 (com.apple.akd/1.0)>"
-    public static let defaultUserAgent      = "AuthKit/1 (Macintosh; OS X 26.6) (com.apple.akd/1.0)"
+    public static let defaultClientInfo     = "<MacBookPro13,3> <Mac OS X;10.12.6;16G29> <com.apple.AuthKit/1 (com.apple.akd/1.0)>"
+    public static let defaultUserAgent      = "akd/1.0 CFNetwork/811.5.4 Darwin/16.7.0"
     public static let defaultRoutingInfo    = "17106176"    // 0x01050500 default US routing code 
     public static let defaultLocalUserID    = "0000000000000000000000000000000000000000000000000000000000000001"
     public static let defaultSerialNumber   = "0"
